@@ -82,3 +82,5 @@ st.write(result)
 
 # table
 st.table(result)
+
+st.caption("GitHub와 Streamlit Cloud를 이용하여 배포한 앱입니다.")
